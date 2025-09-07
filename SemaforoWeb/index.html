@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Simulación de Semáforos en Intersección</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Simulación de Semáforos en Intersección</h1>
+        <div class="intersection">
+            <div class="traffic-light" id="norte-sur">
+                <div class="semaphore red" id="norte"></div>
+                <div class="semaphore red" id="sur"></div>
+            </div>
+            <div class="traffic-light" id="este-oeste">
+                <div class="semaphore red" id="este"></div>
+                <div class="semaphore red" id="oeste"></div>
+            </div>
+        </div>
+        <button id="startStopBtn">Iniciar</button>
+        <div id="estado"></div>
+        <div id="contador">Ciclos Completados: 0</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
